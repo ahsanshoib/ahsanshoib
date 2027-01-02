@@ -181,5 +181,5 @@ I try to build software that is:
 ---
 
 <p align="center">
-  <sub>Building, learning, and improving — one commit at a time.</sub>
+  <sub>Building, learning, and improving — one commit at a time...</sub>
 </p>
